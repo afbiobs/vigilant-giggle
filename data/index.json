@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01T13:59:36.455933",
-  "total_days": 342,
-  "complete_days": 263,
+  "generated": "2026-12-08T23:05:37.140625",
+  "total_days": 343,
+  "complete_days": 264,
   "incomplete_days": 79,
   "days": [
     {
@@ -3314,6 +3314,15 @@
       "day": 342,
       "title": "The pressure of ministry",
       "file": "day-342.json",
+      "has_links": false,
+      "has_highlights": true,
+      "is_complete": true,
+      "missing_sections": []
+    },
+    {
+      "day": 343,
+      "title": "The pressure of ministry",
+      "file": "day-343.json",
       "has_links": false,
       "has_highlights": true,
       "is_complete": true,

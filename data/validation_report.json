@@ -1,9 +1,786 @@
 {
-  "generated": "2026-12-08T23:05:37.142823",
+  "generated": "2026-12-10T00:15:26.547088",
   "summary": {
-    "total_entries": 1,
+    "total_entries": 7,
     "complete": 0,
-    "incomplete": 0
+    "incomplete": 4
   },
-  "issues": []
+  "issues": [
+    {
+      "day": 344,
+      "title": "STUDY TOPIC Jesus’ last words from the cross. Part...",
+      "missing": [
+        "scripture_ref",
+        "scripture_text"
+      ],
+      "warnings": [],
+      "diagnostics": [
+        {
+          "para_index": 0,
+          "text_preview": "Day 344",
+          "classification": "DAY_MARKER",
+          "reason": "Matched day pattern: Day N"
+        },
+        {
+          "para_index": 2,
+          "text_preview": "STUDY TOPIC Jesus’ last words from the cross. Part 1",
+          "classification": "TITLE",
+          "reason": "First non-day paragraph after Day marker, interpreted as title"
+        },
+        {
+          "para_index": 4,
+          "text_preview": "Luke 23:46 ‘’Jesus called out with a loud voice, “Father, into your hands I comm...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 6,
+          "text_preview": "We are going to stand at the foot of the cross and listen to the last words that...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 7,
+          "text_preview": "From the cross, Jesus said seven things, four of these were statements, three of...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 9,
+          "text_preview": "1. \"Father, forgive them, for they know not what they do.\"(Luke 23:34)",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 10,
+          "text_preview": "2. \"Truly, I say to you, today you will be with me in Paradise.\"(Luke 23:43)",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 11,
+          "text_preview": "3. \"Woman, behold your son. Son, behold your mother.\"(John 19:26-27)",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 12,
+          "text_preview": "4. \"My God, my God, why have you forsaken me? (Matthew 27:46/Mark 15:34)",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 13,
+          "text_preview": "5. \"I thirst.’ (John 19:28)",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 14,
+          "text_preview": "6. \"It is finished.’ \"(John 19:30)",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 15,
+          "text_preview": "7. \"Father, into your hands I commit my spirit.\" (Luke 23:46)",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 17,
+          "text_preview": "The last words that people say before they die are very insightful, they are sma...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 19,
+          "text_preview": "Let me share with you some last words of a few famous people.",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 21,
+          "text_preview": "Bob Marley said \"Money can't buy life.\" He died at the age of 36 from cancer.",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 23,
+          "text_preview": "Leonardo De Vinci said ‘I have offended both God and mankind because my work did...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 25,
+          "text_preview": "George Harrison ‘Everything else can wait but the search for God cannot wait. Lo...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 27,
+          "text_preview": "Although the last words of many people have been recorded for us and they are im...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 29,
+          "text_preview": "What can we learn from the Last words of Jesus?",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 31,
+          "text_preview": "Lesson 1 We need to avoid subjective theology.",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 33,
+          "text_preview": "You may be thinking to yourself what is he talking about? We need to recognise w...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 35,
+          "text_preview": "The danger of subjective theology, is when we allow our circumstances to determi...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 36,
+          "text_preview": "Subjective theology is an approach to faith that prioritises personal experience...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 38,
+          "text_preview": "We can base what we think and believe about God on how we are feeling, yet when ...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 40,
+          "text_preview": "How was Jesus able to call God father as he was going through the torture of a h...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 42,
+          "text_preview": "a. We need to recognise that God is immutable.",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 43,
+          "text_preview": "Immutable means that God cannot mutate, God is always the same. He never changes...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 45,
+          "text_preview": "Our circumstances cannot weaken or subtract from God. The God of the bible is th...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 47,
+          "text_preview": "b. We need to know that we can trust God despite our circumstances.",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 49,
+          "text_preview": "We will never experience the cruel, horrible, torturous, circumstances that Jesu...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 51,
+          "text_preview": "Prayer, Father thank you that you will never change nor will you be changed.",
+          "classification": "PRAYER",
+          "reason": "Matched prayer pattern: **Prayer**"
+        },
+        {
+          "para_index": 53,
+          "text_preview": "Bible reading plan in a year: - Philippians 1-4",
+          "classification": "BIBLE_READING",
+          "reason": "Matched Bible reading pattern: Bible reading plan"
+        }
+      ]
+    },
+    {
+      "day": 345,
+      "title": "STUDY TOPIC Jesus’ last words from the cross. Part...",
+      "missing": [
+        "scripture_ref",
+        "scripture_text"
+      ],
+      "warnings": [],
+      "diagnostics": [
+        {
+          "para_index": 55,
+          "text_preview": "Day 345",
+          "classification": "DAY_MARKER",
+          "reason": "Matched day pattern: Day N"
+        },
+        {
+          "para_index": 57,
+          "text_preview": "STUDY TOPIC Jesus’ last words from the cross. Part 2",
+          "classification": "TITLE",
+          "reason": "First non-day paragraph after Day marker, interpreted as title"
+        },
+        {
+          "para_index": 59,
+          "text_preview": "Luke 23:46 ‘’Jesus called out with a loud voice, “Father, into your hands I comm...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 61,
+          "text_preview": "We need to experience vulnerability in prayer.",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 63,
+          "text_preview": "This prayer of Jesus was a prayer of great vulnerability. When he said ‘I commit...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 64,
+          "text_preview": "I think this is very helpful, the things we commit into God’s hands, God treats ...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 65,
+          "text_preview": "Jesus expressed His trust in his father through raw vulnerability.",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 67,
+          "text_preview": "Sometimes our prayers lack a vulnerability.",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 69,
+          "text_preview": "It is entirely normal at times for our prayers to lack vulnerability. However, w...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 70,
+          "text_preview": "Embracing vulnerability in prayer transforms your communication from a routine s...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 72,
+          "text_preview": "Lesson 3 Submission in all of life helps us to submit in times of pain.",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 74,
+          "text_preview": "As we hear these last words of Jesus, they carry a tone of submission and surren...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 76,
+          "text_preview": "We need to think scripturally.",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 78,
+          "text_preview": "As Jesus was on the cross overwhelmed with great physical pain and darkness, aba...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 79,
+          "text_preview": "He was thinking about some of the Psalms.  This last prayer was a quote from psa...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 81,
+          "text_preview": "There is something we need to mention when a Jew in Jesus’ day quoted a part of ...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 82,
+          "text_preview": "‘Raindrops on roses and whiskers on kittens",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 82,
+          "text_preview": "Bright copper kettles and warm woollen mittens",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 82,
+          "text_preview": "Brown paper packages tied up with strings...’",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 83,
+          "text_preview": "What do you think about when you hear these words? I only quoted part of a song....",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 85,
+          "text_preview": "Hanging on the cross thinking of scripture. Jesus was also thinking about others...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 87,
+          "text_preview": "For those who are more practical, using the little energy we have to think about...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 88,
+          "text_preview": "Hanging on a cross thinking about scripture feels counter-intuitive, when your s...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 89,
+          "text_preview": "As Jesus thought about and quoted Psalm 31,nothing in his circumstances changed,...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 91,
+          "text_preview": "There is one more important thing I want to mention.  This phrase ‘Into your han...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 93,
+          "text_preview": "Prayer, Father sometimes I can only pray like a child. Thank you that that is ok...",
+          "classification": "PRAYER",
+          "reason": "Matched prayer pattern: **Prayer**"
+        },
+        {
+          "para_index": 95,
+          "text_preview": "Bible in a year reading plan: - Colossians 1-4",
+          "classification": "BIBLE_READING",
+          "reason": "Matched Bible reading pattern: Bible in a year"
+        }
+      ]
+    },
+    {
+      "day": 349,
+      "title": "STUDY TOPIC The sanctity of work part 1",
+      "missing": [
+        "scripture_ref",
+        "scripture_text"
+      ],
+      "warnings": [],
+      "diagnostics": [
+        {
+          "para_index": 240,
+          "text_preview": "Day 349",
+          "classification": "DAY_MARKER",
+          "reason": "Matched day pattern: Day N"
+        },
+        {
+          "para_index": 242,
+          "text_preview": "STUDY TOPIC The sanctity of work part 1",
+          "classification": "TITLE",
+          "reason": "First non-day paragraph after Day marker, interpreted as title"
+        },
+        {
+          "para_index": 244,
+          "text_preview": "I wonder do you believe that we as Christians should have a completely different...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 246,
+          "text_preview": "Christian writer Dorothy Sayers writing about work wrote: -",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 248,
+          "text_preview": "‘I asked that it should be looked upon, not as a necessary drudgery to be underg...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 250,
+          "text_preview": "If we are going to have a healthy and biblical understanding about work then we ...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 252,
+          "text_preview": "1. Work is only what we get paid to do.",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 253,
+          "text_preview": "So when we think of work, we automatically think in terms of salary, wages, empl...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 254,
+          "text_preview": "When we think about the creation of man, we are told that ‘That the Lord God too...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 255,
+          "text_preview": "You could say that work is ‘fulfilling your God-given responsibility in the plac...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 257,
+          "text_preview": "2. We are inclined to think some jobs or responsibilities have more spiritual si...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 259,
+          "text_preview": "‘Work is sacred.’",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 260,
+          "text_preview": "‘It was ordained by God from the beginning, before the fall of man. After the Fa...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 262,
+          "text_preview": "Some people think that work is a necessary evil. Many people feel trapped in the...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 264,
+          "text_preview": "Let me ask a strange question that might help us develop a more positive attitud...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 265,
+          "text_preview": "‘Do you hate worship? I realise that this a shocking question, and may appear to...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 267,
+          "text_preview": "‘Slaves, obey your earthly masters in everything; and do it, not only when their...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 269,
+          "text_preview": "So what can Proverbs teach about our attitude towards work?",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 271,
+          "text_preview": "In Proverbs there are two words that captivate the teachers attitude towards wor...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 272,
+          "text_preview": "1. We need to avoid laziness. The book of Proverbs introduces us to what some ve...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 273,
+          "text_preview": "He lacks initiative.",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 274,
+          "text_preview": "Solomon compares the life of the sluggard and the ant he says,",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 275,
+          "text_preview": "Go to the ant, you sluggard; consider its ways and be wise! 7 It has no commande...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 275,
+          "text_preview": "and gathers its food at harvest. Proverbs 6:6-7",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 276,
+          "text_preview": "The sluggard lacks the ability to act. He has no vision, no motivation. Proverbs...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 277,
+          "text_preview": "The sluggard will always make an excuse for his inactivity. ‘Listen to his excus...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 278,
+          "text_preview": "It is interesting to note that the Hebrew for sluggard also means to be shifty o...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 279,
+          "text_preview": "‘As the door swings on it hinges so the sluggard turns on his bed’ Proverbs 26:1...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 280,
+          "text_preview": "The sluggard refuses to take responsibility for himself. ‘He buries his hand in ...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 281,
+          "text_preview": "The sluggard are inclined to be unteachable, ‘He is wiser in his own eyes than s...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 283,
+          "text_preview": "The reason why the book of Proverbs is so hard on the sluggard is because lazine...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 285,
+          "text_preview": "‘Your danger and mine is not that we become criminals, but rather we become resp...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 287,
+          "text_preview": "Prayer, Father help me be spiritually minded so I can do my job well.",
+          "classification": "PRAYER",
+          "reason": "Matched prayer pattern: **Prayer**"
+        },
+        {
+          "para_index": 289,
+          "text_preview": "Bible in a year reading plan: - 2 Timothy 1-4",
+          "classification": "BIBLE_READING",
+          "reason": "Matched Bible reading pattern: Bible in a year"
+        }
+      ]
+    },
+    {
+      "day": 350,
+      "title": "STUDY TOPIC The sanctity of work part 2",
+      "missing": [
+        "scripture_ref",
+        "scripture_text"
+      ],
+      "warnings": [],
+      "diagnostics": [
+        {
+          "para_index": 291,
+          "text_preview": "Day 350",
+          "classification": "DAY_MARKER",
+          "reason": "Matched day pattern: Day N"
+        },
+        {
+          "para_index": 293,
+          "text_preview": "STUDY TOPIC The sanctity of work part 2",
+          "classification": "TITLE",
+          "reason": "First non-day paragraph after Day marker, interpreted as title"
+        },
+        {
+          "para_index": 295,
+          "text_preview": "The Positive word diligence",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 296,
+          "text_preview": "The main Hebrew word for diligent means sharp or determined, it paints a picture...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 297,
+          "text_preview": "It is not about over-committing or feeling you have to take on every responsibil...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 298,
+          "text_preview": "There are two other Hebrew words used in proverbs for diligent. One means to be ...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 299,
+          "text_preview": "The third word used carries the idea of knowing or understanding. Diligence is p...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 300,
+          "text_preview": "We are diligent because we want to align our lives with God and His ways. We are...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 302,
+          "text_preview": "Diligence makes the most of God given opportunities.",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 304,
+          "text_preview": "Proverbs 12:27 reads ‘The lazy do not roast any game, but the diligent feed on t...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 305,
+          "text_preview": "The picture here is of two men out hunting for food. The first man catches some ...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 306,
+          "text_preview": "Think of the important opportunities we are given, opportunities to love, opport...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 308,
+          "text_preview": "Diligence does not look for the quick fix or the easy solution",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 310,
+          "text_preview": "Proverbs 21:5 The plans of the diligent lead to profit as surely as haste leads ...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 311,
+          "text_preview": "In Proverbs, if you’re “hasty” you aren’t content with the normal, ongoing proce...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 312,
+          "text_preview": "The diligent person knows when to work and when not to",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 314,
+          "text_preview": "In Proverbs 10:4-5 we read ‘Lazy hands make for poverty, but diligent hands brin...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 315,
+          "text_preview": "This proverb is simply saying that the diligent person knows when he needs to ta...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 317,
+          "text_preview": "A diligent person will have a healthy confidence.",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 319,
+          "text_preview": "Proverbs 22:29 says ‘Do you see someone skilled [same word for diligent] in thei...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 320,
+          "text_preview": "In those days to come before a king could have been a very dangerous thing, you ...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 321,
+          "text_preview": "It would be very easy to read the book of Proverbs like a self-help manual, as i...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 322,
+          "text_preview": "How is it different from plethora of self-help books on the market?",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 323,
+          "text_preview": "The diligent life lived by the wise begins with the fear of the Lord. 20 times i...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 324,
+          "text_preview": "William D. Eisenhower puts it this way in his article 'Fearing God\" in Christian...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 325,
+          "text_preview": "‘Unfortunately, many of us presume that the world is the ultimate threat and tha...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 326,
+          "text_preview": "The book of Proverbs teaches us that wisdom is not simply a matter of learning c...",
+          "classification": "DEVOTIONAL",
+          "reason": "No special markers found, classified as devotional content"
+        },
+        {
+          "para_index": 327,
+          "text_preview": "Prayer, Father may wisdom mark my life.",
+          "classification": "PRAYER",
+          "reason": "Matched prayer pattern: **Prayer**"
+        },
+        {
+          "para_index": 328,
+          "text_preview": "Bible in a year reading plan: - Titus 1-3 Philemon 1",
+          "classification": "BIBLE_READING",
+          "reason": "Matched Bible reading pattern: Bible in a year"
+        }
+      ]
+    }
+  ]
 }

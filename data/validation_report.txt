@@ -1,10 +1,428 @@
 ======================================================================
 THOUGHT PROCESSOR - VALIDATION REPORT
 ======================================================================
-Generated: 2026-12-08 23:05:37
-Total entries processed: 1
-Complete entries: 1
-Entries with issues: 0
+Generated: 2026-12-10 00:15:26
+Total entries processed: 7
+Complete entries: 3
+Entries with issues: 4
 ======================================================================
 
-✅ All entries are complete! No issues found.
+ENTRIES WITH MISSING SECTIONS OR WARNINGS:
+----------------------------------------------------------------------
+
+📅 DAY 344: STUDY TOPIC Jesus’ last words from the cross. Part...
+----------------------------------------
+  ❌ MISSING SECTIONS: scripture_ref, scripture_text
+
+  PARAGRAPH ANALYSIS (what the parser saw):
+    🔢 [DAY_MARKER] Para #0
+       Text: "Day 344"
+       Why:  Matched day pattern: Day N
+    📌 [TITLE] Para #2
+       Text: "STUDY TOPIC Jesus’ last words from the cross. Part 1"
+       Why:  First non-day paragraph after Day marker, interpreted as title
+    💭 [DEVOTIONAL] Para #4
+       Text: "Luke 23:46 ‘’Jesus called out with a loud voice, “Father, into your hands I comm..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #6
+       Text: "We are going to stand at the foot of the cross and listen to the last words that..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #7
+       Text: "From the cross, Jesus said seven things, four of these were statements, three of..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #9
+       Text: "1. "Father, forgive them, for they know not what they do."(Luke 23:34)"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #10
+       Text: "2. "Truly, I say to you, today you will be with me in Paradise."(Luke 23:43)"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #11
+       Text: "3. "Woman, behold your son. Son, behold your mother."(John 19:26-27)"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #12
+       Text: "4. "My God, my God, why have you forsaken me? (Matthew 27:46/Mark 15:34)"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #13
+       Text: "5. "I thirst.’ (John 19:28)"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #14
+       Text: "6. "It is finished.’ "(John 19:30)"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #15
+       Text: "7. "Father, into your hands I commit my spirit." (Luke 23:46)"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #17
+       Text: "The last words that people say before they die are very insightful, they are sma..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #19
+       Text: "Let me share with you some last words of a few famous people."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #21
+       Text: "Bob Marley said "Money can't buy life." He died at the age of 36 from cancer."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #23
+       Text: "Leonardo De Vinci said ‘I have offended both God and mankind because my work did..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #25
+       Text: "George Harrison ‘Everything else can wait but the search for God cannot wait. Lo..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #27
+       Text: "Although the last words of many people have been recorded for us and they are im..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #29
+       Text: "What can we learn from the Last words of Jesus?"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #31
+       Text: "Lesson 1 We need to avoid subjective theology."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #33
+       Text: "You may be thinking to yourself what is he talking about? We need to recognise w..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #35
+       Text: "The danger of subjective theology, is when we allow our circumstances to determi..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #36
+       Text: "Subjective theology is an approach to faith that prioritises personal experience..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #38
+       Text: "We can base what we think and believe about God on how we are feeling, yet when ..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #40
+       Text: "How was Jesus able to call God father as he was going through the torture of a h..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #42
+       Text: "a. We need to recognise that God is immutable."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #43
+       Text: "Immutable means that God cannot mutate, God is always the same. He never changes..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #45
+       Text: "Our circumstances cannot weaken or subtract from God. The God of the bible is th..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #47
+       Text: "b. We need to know that we can trust God despite our circumstances."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #49
+       Text: "We will never experience the cruel, horrible, torturous, circumstances that Jesu..."
+       Why:  No special markers found, classified as devotional content
+    🙏 [PRAYER] Para #51
+       Text: "Prayer, Father thank you that you will never change nor will you be changed."
+       Why:  Matched prayer pattern: **Prayer**
+    📚 [BIBLE_READING] Para #53
+       Text: "Bible reading plan in a year: - Philippians 1-4"
+       Why:  Matched Bible reading pattern: Bible reading plan
+
+  💡 SUGGESTIONS TO FIX:
+     - Add 'Study Text: [Book Chapter:Verse]' line after the title
+       Example: 'Study Text: John 3:16-18'
+     - Add the actual scripture quote after the reference line
+
+
+📅 DAY 345: STUDY TOPIC Jesus’ last words from the cross. Part...
+----------------------------------------
+  ❌ MISSING SECTIONS: scripture_ref, scripture_text
+
+  PARAGRAPH ANALYSIS (what the parser saw):
+    🔢 [DAY_MARKER] Para #55
+       Text: "Day 345"
+       Why:  Matched day pattern: Day N
+    📌 [TITLE] Para #57
+       Text: "STUDY TOPIC Jesus’ last words from the cross. Part 2"
+       Why:  First non-day paragraph after Day marker, interpreted as title
+    💭 [DEVOTIONAL] Para #59
+       Text: "Luke 23:46 ‘’Jesus called out with a loud voice, “Father, into your hands I comm..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #61
+       Text: "We need to experience vulnerability in prayer."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #63
+       Text: "This prayer of Jesus was a prayer of great vulnerability. When he said ‘I commit..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #64
+       Text: "I think this is very helpful, the things we commit into God’s hands, God treats ..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #65
+       Text: "Jesus expressed His trust in his father through raw vulnerability."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #67
+       Text: "Sometimes our prayers lack a vulnerability."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #69
+       Text: "It is entirely normal at times for our prayers to lack vulnerability. However, w..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #70
+       Text: "Embracing vulnerability in prayer transforms your communication from a routine s..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #72
+       Text: "Lesson 3 Submission in all of life helps us to submit in times of pain."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #74
+       Text: "As we hear these last words of Jesus, they carry a tone of submission and surren..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #76
+       Text: "We need to think scripturally."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #78
+       Text: "As Jesus was on the cross overwhelmed with great physical pain and darkness, aba..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #79
+       Text: "He was thinking about some of the Psalms.  This last prayer was a quote from psa..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #81
+       Text: "There is something we need to mention when a Jew in Jesus’ day quoted a part of ..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #82
+       Text: "‘Raindrops on roses and whiskers on kittens"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #82
+       Text: "Bright copper kettles and warm woollen mittens"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #82
+       Text: "Brown paper packages tied up with strings...’"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #83
+       Text: "What do you think about when you hear these words? I only quoted part of a song...."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #85
+       Text: "Hanging on the cross thinking of scripture. Jesus was also thinking about others..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #87
+       Text: "For those who are more practical, using the little energy we have to think about..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #88
+       Text: "Hanging on a cross thinking about scripture feels counter-intuitive, when your s..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #89
+       Text: "As Jesus thought about and quoted Psalm 31,nothing in his circumstances changed,..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #91
+       Text: "There is one more important thing I want to mention.  This phrase ‘Into your han..."
+       Why:  No special markers found, classified as devotional content
+    🙏 [PRAYER] Para #93
+       Text: "Prayer, Father sometimes I can only pray like a child. Thank you that that is ok..."
+       Why:  Matched prayer pattern: **Prayer**
+    📚 [BIBLE_READING] Para #95
+       Text: "Bible in a year reading plan: - Colossians 1-4"
+       Why:  Matched Bible reading pattern: Bible in a year
+
+  💡 SUGGESTIONS TO FIX:
+     - Add 'Study Text: [Book Chapter:Verse]' line after the title
+       Example: 'Study Text: John 3:16-18'
+     - Add the actual scripture quote after the reference line
+
+
+📅 DAY 349: STUDY TOPIC The sanctity of work part 1
+----------------------------------------
+  ❌ MISSING SECTIONS: scripture_ref, scripture_text
+
+  PARAGRAPH ANALYSIS (what the parser saw):
+    🔢 [DAY_MARKER] Para #240
+       Text: "Day 349"
+       Why:  Matched day pattern: Day N
+    📌 [TITLE] Para #242
+       Text: "STUDY TOPIC The sanctity of work part 1"
+       Why:  First non-day paragraph after Day marker, interpreted as title
+    💭 [DEVOTIONAL] Para #244
+       Text: "I wonder do you believe that we as Christians should have a completely different..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #246
+       Text: "Christian writer Dorothy Sayers writing about work wrote: -"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #248
+       Text: "‘I asked that it should be looked upon, not as a necessary drudgery to be underg..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #250
+       Text: "If we are going to have a healthy and biblical understanding about work then we ..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #252
+       Text: "1. Work is only what we get paid to do."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #253
+       Text: "So when we think of work, we automatically think in terms of salary, wages, empl..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #254
+       Text: "When we think about the creation of man, we are told that ‘That the Lord God too..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #255
+       Text: "You could say that work is ‘fulfilling your God-given responsibility in the plac..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #257
+       Text: "2. We are inclined to think some jobs or responsibilities have more spiritual si..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #259
+       Text: "‘Work is sacred.’"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #260
+       Text: "‘It was ordained by God from the beginning, before the fall of man. After the Fa..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #262
+       Text: "Some people think that work is a necessary evil. Many people feel trapped in the..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #264
+       Text: "Let me ask a strange question that might help us develop a more positive attitud..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #265
+       Text: "‘Do you hate worship? I realise that this a shocking question, and may appear to..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #267
+       Text: "‘Slaves, obey your earthly masters in everything; and do it, not only when their..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #269
+       Text: "So what can Proverbs teach about our attitude towards work?"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #271
+       Text: "In Proverbs there are two words that captivate the teachers attitude towards wor..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #272
+       Text: "1. We need to avoid laziness. The book of Proverbs introduces us to what some ve..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #273
+       Text: "He lacks initiative."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #274
+       Text: "Solomon compares the life of the sluggard and the ant he says,"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #275
+       Text: "Go to the ant, you sluggard; consider its ways and be wise! 7 It has no commande..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #275
+       Text: "and gathers its food at harvest. Proverbs 6:6-7"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #276
+       Text: "The sluggard lacks the ability to act. He has no vision, no motivation. Proverbs..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #277
+       Text: "The sluggard will always make an excuse for his inactivity. ‘Listen to his excus..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #278
+       Text: "It is interesting to note that the Hebrew for sluggard also means to be shifty o..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #279
+       Text: "‘As the door swings on it hinges so the sluggard turns on his bed’ Proverbs 26:1..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #280
+       Text: "The sluggard refuses to take responsibility for himself. ‘He buries his hand in ..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #281
+       Text: "The sluggard are inclined to be unteachable, ‘He is wiser in his own eyes than s..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #283
+       Text: "The reason why the book of Proverbs is so hard on the sluggard is because lazine..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #285
+       Text: "‘Your danger and mine is not that we become criminals, but rather we become resp..."
+       Why:  No special markers found, classified as devotional content
+    🙏 [PRAYER] Para #287
+       Text: "Prayer, Father help me be spiritually minded so I can do my job well."
+       Why:  Matched prayer pattern: **Prayer**
+    📚 [BIBLE_READING] Para #289
+       Text: "Bible in a year reading plan: - 2 Timothy 1-4"
+       Why:  Matched Bible reading pattern: Bible in a year
+
+  💡 SUGGESTIONS TO FIX:
+     - Add 'Study Text: [Book Chapter:Verse]' line after the title
+       Example: 'Study Text: John 3:16-18'
+     - Add the actual scripture quote after the reference line
+
+
+📅 DAY 350: STUDY TOPIC The sanctity of work part 2
+----------------------------------------
+  ❌ MISSING SECTIONS: scripture_ref, scripture_text
+
+  PARAGRAPH ANALYSIS (what the parser saw):
+    🔢 [DAY_MARKER] Para #291
+       Text: "Day 350"
+       Why:  Matched day pattern: Day N
+    📌 [TITLE] Para #293
+       Text: "STUDY TOPIC The sanctity of work part 2"
+       Why:  First non-day paragraph after Day marker, interpreted as title
+    💭 [DEVOTIONAL] Para #295
+       Text: "The Positive word diligence"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #296
+       Text: "The main Hebrew word for diligent means sharp or determined, it paints a picture..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #297
+       Text: "It is not about over-committing or feeling you have to take on every responsibil..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #298
+       Text: "There are two other Hebrew words used in proverbs for diligent. One means to be ..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #299
+       Text: "The third word used carries the idea of knowing or understanding. Diligence is p..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #300
+       Text: "We are diligent because we want to align our lives with God and His ways. We are..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #302
+       Text: "Diligence makes the most of God given opportunities."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #304
+       Text: "Proverbs 12:27 reads ‘The lazy do not roast any game, but the diligent feed on t..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #305
+       Text: "The picture here is of two men out hunting for food. The first man catches some ..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #306
+       Text: "Think of the important opportunities we are given, opportunities to love, opport..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #308
+       Text: "Diligence does not look for the quick fix or the easy solution"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #310
+       Text: "Proverbs 21:5 The plans of the diligent lead to profit as surely as haste leads ..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #311
+       Text: "In Proverbs, if you’re “hasty” you aren’t content with the normal, ongoing proce..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #312
+       Text: "The diligent person knows when to work and when not to"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #314
+       Text: "In Proverbs 10:4-5 we read ‘Lazy hands make for poverty, but diligent hands brin..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #315
+       Text: "This proverb is simply saying that the diligent person knows when he needs to ta..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #317
+       Text: "A diligent person will have a healthy confidence."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #319
+       Text: "Proverbs 22:29 says ‘Do you see someone skilled [same word for diligent] in thei..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #320
+       Text: "In those days to come before a king could have been a very dangerous thing, you ..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #321
+       Text: "It would be very easy to read the book of Proverbs like a self-help manual, as i..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #322
+       Text: "How is it different from plethora of self-help books on the market?"
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #323
+       Text: "The diligent life lived by the wise begins with the fear of the Lord. 20 times i..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #324
+       Text: "William D. Eisenhower puts it this way in his article 'Fearing God" in Christian..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #325
+       Text: "‘Unfortunately, many of us presume that the world is the ultimate threat and tha..."
+       Why:  No special markers found, classified as devotional content
+    💭 [DEVOTIONAL] Para #326
+       Text: "The book of Proverbs teaches us that wisdom is not simply a matter of learning c..."
+       Why:  No special markers found, classified as devotional content
+    🙏 [PRAYER] Para #327
+       Text: "Prayer, Father may wisdom mark my life."
+       Why:  Matched prayer pattern: **Prayer**
+    📚 [BIBLE_READING] Para #328
+       Text: "Bible in a year reading plan: - Titus 1-3 Philemon 1"
+       Why:  Matched Bible reading pattern: Bible in a year
+
+  💡 SUGGESTIONS TO FIX:
+     - Add 'Study Text: [Book Chapter:Verse]' line after the title
+       Example: 'Study Text: John 3:16-18'
+     - Add the actual scripture quote after the reference line
+
+======================================================================
+END OF REPORT
+======================================================================

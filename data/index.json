@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-08T23:05:37.140625",
-  "total_days": 343,
-  "complete_days": 264,
-  "incomplete_days": 79,
+  "generated": "2026-12-10T00:15:26.544370",
+  "total_days": 350,
+  "complete_days": 267,
+  "incomplete_days": 83,
   "days": [
     {
       "day": 1,
@@ -3327,6 +3327,81 @@
       "has_highlights": true,
       "is_complete": true,
       "missing_sections": []
+    },
+    {
+      "day": 344,
+      "title": "STUDY TOPIC Jesus\u2019 last words from the cross. Part 1",
+      "file": "day-344.json",
+      "has_links": false,
+      "has_highlights": true,
+      "is_complete": false,
+      "missing_sections": [
+        "scripture_ref",
+        "scripture_text"
+      ]
+    },
+    {
+      "day": 345,
+      "title": "STUDY TOPIC Jesus\u2019 last words from the cross. Part 2",
+      "file": "day-345.json",
+      "has_links": false,
+      "has_highlights": true,
+      "is_complete": false,
+      "missing_sections": [
+        "scripture_ref",
+        "scripture_text"
+      ]
+    },
+    {
+      "day": 346,
+      "title": "Jesus and his brothers. Part 1",
+      "file": "day-346.json",
+      "has_links": false,
+      "has_highlights": true,
+      "is_complete": true,
+      "missing_sections": []
+    },
+    {
+      "day": 347,
+      "title": "Jesus and his brothers. Part 2",
+      "file": "day-347.json",
+      "has_links": false,
+      "has_highlights": true,
+      "is_complete": true,
+      "missing_sections": []
+    },
+    {
+      "day": 348,
+      "title": "Jesus and his brothers. Part 3",
+      "file": "day-348.json",
+      "has_links": false,
+      "has_highlights": true,
+      "is_complete": true,
+      "missing_sections": []
+    },
+    {
+      "day": 349,
+      "title": "STUDY TOPIC The sanctity of work part 1",
+      "file": "day-349.json",
+      "has_links": true,
+      "has_highlights": false,
+      "is_complete": false,
+      "missing_sections": [
+        "scripture_ref",
+        "scripture_text"
+      ]
+    },
+    {
+      "day": 350,
+      "title": "STUDY TOPIC The sanctity of work part 2",
+      "file": "day-350.json",
+      "has_links": false,
+      "has_highlights": false,
+      "is_complete": false,
+      "missing_sections": [
+        "scripture_ref",
+        "scripture_text"
+      ]
     }
   ]
 }

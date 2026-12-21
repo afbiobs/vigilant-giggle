@@ -85,6 +85,10 @@ jobs:
             python prepare_thoughts_v2.py "$DOCX_PATH" data
           done <<< "$DOCX_LIST"
 
+      - name: Sanity-check parsed days
+        if: steps.resolve.outputs.docx_list != ''
+        run: python check_days.py data -o data/sanity_report.txt
+
       - name: Commit generated data files
         if: steps.resolve.outputs.docx_list != ''
         shell: bash

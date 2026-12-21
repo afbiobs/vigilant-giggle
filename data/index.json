@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-16T07:49:04.539861",
+  "generated": "2026-12-21T19:09:38.167839",
   "total_days": 359,
-  "complete_days": 276,
-  "incomplete_days": 83,
+  "complete_days": 286,
+  "incomplete_days": 73,
   "days": [
     {
       "day": 1,
@@ -721,8 +721,7 @@
       "is_complete": false,
       "missing_sections": [
         "scripture_ref",
-        "scripture_text",
-        "bible_reading"
+        "scripture_text"
       ]
     },
     {
@@ -1360,15 +1359,12 @@
     },
     {
       "day": 141,
-      "title": "STUDY TOPIC Nativity part 10",
+      "title": "STUDY TOPIC: Nativity part 10",
       "file": "day-141.json",
       "has_links": false,
       "has_highlights": false,
-      "is_complete": false,
-      "missing_sections": [
-        "scripture_ref",
-        "scripture_text"
-      ]
+      "is_complete": true,
+      "missing_sections": []
     },
     {
       "day": 142,
@@ -2060,7 +2056,7 @@
     },
     {
       "day": 211,
-      "title": "A W Tozer Said \u201cWhat comes into our minds when we think about God is the most important thing about us.\u201d",
+      "title": "Pure in heart part 1",
       "file": "day-211.json",
       "has_links": false,
       "has_highlights": true,
@@ -2069,7 +2065,7 @@
     },
     {
       "day": 212,
-      "title": "However being pure in heart has a lot to do with our attitude towards our own personal sin. Being pure in heart begins with a realistic self awareness. It starts with the acknowledgement that we cannot stay the way we are and we need to experience the ongoing transformational power of the gospel. Salvation is more about what God is doing in our hearts in the present rather than what he did in the past.",
+      "title": "Pure in heart part 2",
       "file": "day-212.json",
       "has_links": false,
       "has_highlights": true,
@@ -2078,7 +2074,7 @@
     },
     {
       "day": 213,
-      "title": "Can you imagine living a life that has been purified from shame and guilt?",
+      "title": "Pure in heart part 3",
       "file": "day-213.json",
       "has_links": false,
       "has_highlights": true,
@@ -2294,7 +2290,7 @@
     },
     {
       "day": 237,
-      "title": "\u201cI have much more to say to you, more than you can now bear.\u00a0\u00a0But when he, the Spirit of truth,\u00a0comes, he will guide you into all the truth.\u00a0He will not speak on his own; he will speak only what he hears, and he will tell you what is yet to come.\u00a0He will glorify me because it is from me that he will receive what he will make known to you.\u00a01All that belongs to the Father is mine.\u00a0That is why I said the Spirit will receive from me what he will make known to you.\u201d",
+      "title": "Enjoying the Spirit of God. part 1",
       "file": "day-237.json",
       "has_links": false,
       "has_highlights": false,
@@ -2303,7 +2299,7 @@
     },
     {
       "day": 238,
-      "title": "\u201cI have much more to say to you, more than you can now bear.\u00a0\u00a0But when he, the Spirit of truth,\u00a0comes, he will guide you into all the truth.\u00a0He will not speak on his own; he will speak only what he hears, and he will tell you what is yet to come.\u00a0He will glorify me because it is from me that he will receive what he will make known to you.\u00a01All that belongs to the Father is mine.\u00a0That is why I said the Spirit will receive from me what he will make known to you.\u201d",
+      "title": "Enjoying the Spirit of God. part 2",
       "file": "day-238.json",
       "has_links": false,
       "has_highlights": true,
@@ -2312,7 +2308,7 @@
     },
     {
       "day": 239,
-      "title": "\u201cI have much more to say to you, more than you can now bear.\u00a0\u00a0But when he, the Spirit of truth\u00a0comes, he will guide you into all the truth.\u00a0He will not speak on his own; he will speak only what he hears, and he will tell you what is yet to come.\u00a0He will glorify me because it is from me that he will receive what he will make known to you.\u00a0All that belongs to the Father is mine.\u00a0That is why I said the Spirit will receive from me what he will make known to you.\u201d",
+      "title": "Enjoying the Spirit of God. part3",
       "file": "day-239.json",
       "has_links": false,
       "has_highlights": false,
@@ -2592,11 +2588,8 @@
       "file": "day-264.json",
       "has_links": false,
       "has_highlights": false,
-      "is_complete": false,
-      "missing_sections": [
-        "scripture_ref",
-        "scripture_text"
-      ]
+      "is_complete": true,
+      "missing_sections": []
     },
     {
       "day": 265,
@@ -2604,11 +2597,8 @@
       "file": "day-265.json",
       "has_links": false,
       "has_highlights": false,
-      "is_complete": false,
-      "missing_sections": [
-        "scripture_ref",
-        "scripture_text"
-      ]
+      "is_complete": true,
+      "missing_sections": []
     },
     {
       "day": 266,
@@ -2616,11 +2606,8 @@
       "file": "day-266.json",
       "has_links": true,
       "has_highlights": false,
-      "is_complete": false,
-      "missing_sections": [
-        "scripture_ref",
-        "scripture_text"
-      ]
+      "is_complete": true,
+      "missing_sections": []
     },
     {
       "day": 267,
@@ -2637,11 +2624,8 @@
       "file": "day-268.json",
       "has_links": false,
       "has_highlights": true,
-      "is_complete": false,
-      "missing_sections": [
-        "scripture_ref",
-        "scripture_text"
-      ]
+      "is_complete": true,
+      "missing_sections": []
     },
     {
       "day": 269,
@@ -2649,11 +2633,8 @@
       "file": "day-269.json",
       "has_links": false,
       "has_highlights": true,
-      "is_complete": false,
-      "missing_sections": [
-        "scripture_ref",
-        "scripture_text"
-      ]
+      "is_complete": true,
+      "missing_sections": []
     },
     {
       "day": 270,
@@ -2661,15 +2642,12 @@
       "file": "day-270.json",
       "has_links": false,
       "has_highlights": true,
-      "is_complete": false,
-      "missing_sections": [
-        "scripture_ref",
-        "scripture_text"
-      ]
+      "is_complete": true,
+      "missing_sections": []
     },
     {
       "day": 271,
-      "title": "The Holler in the dark. The story of Bartimeus.",
+      "title": "The Holler in the dark. The story of Bartimeus",
       "file": "day-271.json",
       "has_links": false,
       "has_highlights": true,
@@ -2727,10 +2705,8 @@
       "file": "day-277.json",
       "has_links": false,
       "has_highlights": true,
-      "is_complete": false,
-      "missing_sections": [
-        "bible_reading"
-      ]
+      "is_complete": true,
+      "missing_sections": []
     },
     {
       "day": 278,
@@ -3330,27 +3306,21 @@
     },
     {
       "day": 344,
-      "title": "STUDY TOPIC Jesus\u2019 last words from the cross. Part 1",
+      "title": "Jesus\u2019 last words from the cross. Part 1",
       "file": "day-344.json",
       "has_links": false,
       "has_highlights": true,
-      "is_complete": false,
-      "missing_sections": [
-        "scripture_ref",
-        "scripture_text"
-      ]
+      "is_complete": true,
+      "missing_sections": []
     },
     {
       "day": 345,
-      "title": "STUDY TOPIC Jesus\u2019 last words from the cross. Part 2",
+      "title": "Jesus\u2019 last words from the cross. Part 2",
       "file": "day-345.json",
       "has_links": false,
       "has_highlights": true,
-      "is_complete": false,
-      "missing_sections": [
-        "scripture_ref",
-        "scripture_text"
-      ]
+      "is_complete": true,
+      "missing_sections": []
     },
     {
       "day": 346,
@@ -3423,7 +3393,7 @@
     },
     {
       "day": 353,
-      "title": "\u2018\u201913 See, my servant will prosper; he will be highly exalted. 14 But many were amazed when they saw him. His face was so disfigured he seemed hardly human, and from his appearance, one would scarcely know he was a man. 15 And he will startle many nations. Kings will stand speechless in his presence. For they will see what they had not been told; they will understand what they had not heard about.  53:1 Who has believed our message? To whom has the Lord revealed his powerful arm? 2 My servant grew up in the Lord\u2019s presence like a tender green shoot, like a root in dry ground. There was nothing beautiful or majestic about his appearance, nothing to attract us to him. 3He was despised and rejected\u2014a man of sorrows, acquainted with deepest grief. We turned our backs on him and looked the other way. He was despised, and we did not care. 4 Yet it was our weaknesses he carried; it was our sorrows that weighed him down. And we thought his troubles were a punishment from God, a punishment for his own sins! 5 But he was pierced for our rebellion, crushed for our sins. He was beaten so we could be whole. He was whipped so we could be healed. 6 All of us, like sheep, have strayed away. We have left God\u2019s paths to follow our own. Yet the Lord laid on him the sins of us all. 7 He was oppressed and treated harshly, yet he never said a word. He was led like a lamb to the slaughter. And as a sheep is silent before the shearers, he did not open his mouth. 8 Unjustly condemned, he was led away. No one cared that he died without descendants, that his life was cut short in midstream. But he was struck down for the rebellion of my people. 9 He had done no wrong and had never deceived anyone. But he was buried like a criminal; he was put in a rich man\u2019s grave. 10 But it was the Lord\u2019s good plan to crush him and cause him grief.  Yet when his life is made an offering for sin, he will have many descendants. He will enjoy a long life, and the Lord\u2019s good plan will prosper in his hands. 11 When he sees all that is accomplished by his anguish, he will be satisfied. And because of his experience, my righteous servant will make it possible for many to be counted righteous, for he will bear all their sins. He will give him the honour of a victorious soldier, because he exposed himself to death.  He was counted among the rebels. He bore the sins of many and interceded for rebels.\u2019\u2019",
+      "title": "At the foot of the cross. Part 1",
       "file": "day-353.json",
       "has_links": true,
       "has_highlights": false,
@@ -3432,7 +3402,7 @@
     },
     {
       "day": 354,
-      "title": "\u2018\u201913 See, my servant will prosper; he will be highly exalted. 14 But many were amazed when they saw him. His face was so disfigured he seemed hardly human, and from his appearance, one would scarcely know he was a man. 15 And he will startle many nations. Kings will stand speechless in his presence. For they will see what they had not been told; they will understand what they had not heard about.  53:1 Who has believed our message? To whom has the Lord revealed his powerful arm? 2 My servant grew up in the Lord\u2019s presence like a tender green shoot, like a root in dry ground. There was nothing beautiful or majestic about his appearance, nothing to attract us to him. 3He was despised and rejected\u2014a man of sorrows, acquainted with deepest grief. We turned our backs on him and looked the other way. He was despised, and we did not care. 4 Yet it was our weaknesses he carried; it was our sorrows that weighed him down. And we thought his troubles were a punishment from God, a punishment for his own sins! 5 But he was pierced for our rebellion, crushed for our sins. He was beaten so we could be whole. He was whipped so we could be healed. 6 All of us, like sheep, have strayed away. We have left God\u2019s paths to follow our own. Yet the Lord laid on him the sins of us all. 7 He was oppressed and treated harshly, yet he never said a word. He was led like a lamb to the slaughter. And as a sheep is silent before the shearers, he did not open his mouth. 8 Unjustly condemned, he was led away. No one cared that he died without descendants, that his life was cut short in midstream. But he was struck down for the rebellion of my people. 9 He had done no wrong and had never deceived anyone. But he was buried like a criminal; he was put in a rich man\u2019s grave. 10 But it was the Lord\u2019s good plan to crush him and cause him grief.  Yet when his life is made an offering for sin, he will have many descendants. He will enjoy a long life, and the Lord\u2019s good plan will prosper in his hands. 11 When he sees all that is accomplished by his anguish, he will be satisfied. And because of his experience, my righteous servant will make it possible for many to be counted righteous, for he will bear all their sins. He will give him the honour of a victorious soldier, because he exposed himself to death.  He was counted among the rebels. He bore the sins of many and interceded for rebels.\u2019\u2019",
+      "title": "At the foot of the cross. Part 2",
       "file": "day-354.json",
       "has_links": false,
       "has_highlights": false,
@@ -3441,7 +3411,7 @@
     },
     {
       "day": 355,
-      "title": "\u2018\u201913 See, my servant will prosper; he will be highly exalted. 14 But many were amazed when they saw him. His face was so disfigured he seemed hardly human, and from his appearance, one would scarcely know he was a man. 15 And he will startle many nations. Kings will stand speechless in his presence. For they will see what they had not been told; they will understand what they had not heard about.  53:1 Who has believed our message? To whom has the Lord revealed his powerful arm? 2 My servant grew up in the Lord\u2019s presence like a tender green shoot, like a root in dry ground. There was nothing beautiful or majestic about his appearance, nothing to attract us to him. 3He was despised and rejected\u2014a man of sorrows, acquainted with deepest grief. We turned our backs on him and looked the other way. He was despised, and we did not care. 4 Yet it was our weaknesses he carried; it was our sorrows that weighed him down. And we thought his troubles were a punishment from God, a punishment for his own sins! 5 But he was pierced for our rebellion, crushed for our sins. He was beaten so we could be whole. He was whipped so we could be healed. 6 All of us, like sheep, have strayed away. We have left God\u2019s paths to follow our own. Yet the Lord laid on him the sins of us all. 7 He was oppressed and treated harshly, yet he never said a word. He was led like a lamb to the slaughter. And as a sheep is silent before the shearers, he did not open his mouth. 8 Unjustly condemned, he was led away. No one cared that he died without descendants, that his life was cut short in midstream, But he was struck down for the rebellion of my people. 9 He had done no wrong and had never deceived anyone. But he was buried like a criminal; he was put in a rich man\u2019s grave. 10 But it was the Lord\u2019s good plan to crush him and cause him grief.  Yet when his life is made an offering for sin, he will have many descendants. He will enjoy a long life, and the Lord\u2019s good plan will prosper in his hands. 11 When he sees all that is accomplished by his anguish, he will be satisfied. And because of his experience, my righteous servant will make it possible for many to be counted righteous, for he will bear all their sins. He will give him the honour of a victorious soldier, because he exposed himself to death.  He was counted among the rebels. He bore the sins of many and interceded for rebels.\u2019\u2019",
+      "title": "At the foot of the cross. Part 3",
       "file": "day-355.json",
       "has_links": true,
       "has_highlights": false,
@@ -3450,7 +3420,7 @@
     },
     {
       "day": 356,
-      "title": "\u2018\u201913 See, my servant will prosper; he will be highly exalted. 14 But many were amazed when they saw him. His face was so disfigured he seemed hardly human, and from his appearance, one would scarcely know he was a man. 15 And he will startle many nations. Kings will stand speechless in his presence. For they will see what they had not been told; they will understand what they had not heard about.  53:1 Who has believed our message? To whom has the Lord revealed his powerful arm? 2 My servant grew up in the Lord\u2019s presence like a tender green shoot, like a root in dry ground. There was nothing beautiful or majestic about his appearance, nothing to attract us to him. 3He was despised and rejected\u2014a man of sorrows, acquainted with deepest grief. We turned our backs on him and looked the other way. He was despised, and we did not care. 4 Yet it was our weaknesses he carried; it was our sorrows that weighed him down. And we thought his troubles were a punishment from God, a punishment for his own sins! 5 But he was pierced for our rebellion, crushed for our sins. He was beaten so we could be whole. He was whipped so we could be healed. 6 All of us, like sheep, have strayed away. We have left God\u2019s paths to follow our own. Yet the Lord laid on him the sins of us all. 7 He was oppressed and treated harshly, yet he never said a word. He was led like a lamb to the slaughter. And as a sheep is silent before the shearers, he did not open his mouth. 8 Unjustly condemned, he was led away. No one cared that he died without descendants, that his life was cut short in midstream, But he was struck down for the rebellion of my people. 9 He had done no wrong and had never deceived anyone. But he was buried like a criminal; he was put in a rich man\u2019s grave. 10 But it was the Lord\u2019s good plan to crush him and cause him grief.  Yet when his life is made an offering for sin, he will have many descendants. He will enjoy a long life, and the Lord\u2019s good plan will prosper in his hands. 11 When he sees all that is accomplished by his anguish, he will be satisfied. And because of his experience, my righteous servant will make it possible for many to be counted righteous, for he will bear all their sins. 12 I will give him the honour of a victorious soldier, because he exposed himself to death.  He was counted among the rebels. He bore the sins of many and interceded for rebels.\u2019\u2019",
+      "title": "At the foot of the cross. Part 4",
       "file": "day-356.json",
       "has_links": true,
       "has_highlights": false,
@@ -3459,7 +3429,7 @@
     },
     {
       "day": 357,
-      "title": "\u2018\u201913 See, my servant will prosper; he will be highly exalted. 14 But many were amazed when they saw him. His face was so disfigured he seemed hardly human, and from his appearance, one would scarcely know he was a man. 15 And he will startle many nations. Kings will stand speechless in his presence. For they will see what they had not been told; they will understand what they had not heard about.  53:1 Who has believed our message? To whom has the Lord revealed his powerful arm? 2 My servant grew up in the Lord\u2019s presence like a tender green shoot, like a root in dry ground. There was nothing beautiful or majestic about his appearance, nothing to attract us to him. 3He was despised and rejected\u2014a man of sorrows, acquainted with deepest grief. We turned our backs on him and looked the other way. He was despised, and we did not care. 4 Yet it was our weaknesses he carried; it was our sorrows that weighed him down. And we thought his troubles were a punishment from God, a punishment for his own sins! 5 But he was pierced for our rebellion, crushed for our sins. He was beaten so we could be whole. He was whipped so we could be healed. 6 All of us, like sheep, have strayed away. We have left God\u2019s paths to follow our own. Yet the Lord laid on him the sins of us all. 7 He was oppressed and treated harshly, yet he never said a word. He was led like a lamb to the slaughter. And as a sheep is silent before the shearers, he did not open his mouth. 8 Unjustly condemned, he was led away. No one cared that he died without descendants, that his life was cut short in midstream, But he was struck down for the rebellion of my people. 9 He had done no wrong and had never deceived anyone. But he was buried like a criminal; he was put in a rich man\u2019s grave. 10 But it was the Lord\u2019s good plan to crush him and cause him grief.  Yet when his life is made an offering for sin, he will have many descendants. He will enjoy a long life, and the Lord\u2019s good plan will prosper in his hands. 11 When he sees all that is accomplished by his anguish, he will be satisfied. And because of his experience, my righteous servant will make it possible for many to be counted righteous, for he will bear all their sins. 12 I will give him the honour of a victorious soldier, because he exposed himself to death.  He was counted among the rebels. He bore the sins of many and interceded for rebels.",
+      "title": "At the foot of the cross. Part 5",
       "file": "day-357.json",
       "has_links": false,
       "has_highlights": false,
@@ -3468,7 +3438,7 @@
     },
     {
       "day": 358,
-      "title": "\u2018\u201913 See, my servant will prosper; he will be highly exalted. 14 But many were amazed when they saw him. His face was so disfigured he seemed hardly human, and from his appearance, one would scarcely know he was a man. 15 And he will startle many nations. Kings will stand speechless in his presence. For they will see what they had not been told; they will understand what they had not heard about.  53:1 Who has believed our message? To whom has the Lord revealed his powerful arm? 2 My servant grew up in the Lord\u2019s presence like a tender green shoot, like a root in dry ground. There was nothing beautiful or majestic about his appearance, nothing to attract us to him. 3He was despised and rejected\u2014a man of sorrows, acquainted with deepest grief. We turned our backs on him and looked the other way. He was despised, and we did not care. 4 Yet it was our weaknesses he carried; it was our sorrows that weighed him down. And we thought his troubles were a punishment from God, a punishment for his own sins! 5 But he was pierced for our rebellion, crushed for our sins. He was beaten so we could be whole. He was whipped so we could be healed. 6 All of us, like sheep, have strayed away. We have left God\u2019s paths to follow our own. Yet the Lord laid on him the sins of us all. 7 He was oppressed and treated harshly, yet he never said a word. He was led like a lamb to the slaughter. And as a sheep is silent before the shearers, he did not open his mouth. 8 Unjustly condemned, he was led away. No one cared that he died without descendants, that his life was cut short in midstream, But he was struck down for the rebellion of my people. 9 He had done no wrong and had never deceived anyone. But he was buried like a criminal; he was put in a rich man\u2019s grave. 10 But it was the Lord\u2019s good plan to crush him and cause him grief.  Yet when his life is made an offering for sin, he will have many descendants. He will enjoy a long life, and the Lord\u2019s good plan will prosper in his hands. 11 When he sees all that is accomplished by his anguish, he will be satisfied. And because of his experience, my righteous servant will make it possible for many to be counted righteous, for he will bear all their sins. 12 I will give him the honour of a victorious soldier, because he exposed himself to death.  He was counted among the rebels. He bore the sins of many and interceded for rebels.\u2019\u2019",
+      "title": "At the foot of the cross. Part 6",
       "file": "day-358.json",
       "has_links": false,
       "has_highlights": false,

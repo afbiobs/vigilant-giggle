@@ -54,16 +54,20 @@ class RobustThoughtProcessor:
         self.study_text_patterns = [
             (re.compile(r'study\s*text', re.IGNORECASE), "study text"),
             (re.compile(r'scripture\s*ref', re.IGNORECASE), "scripture ref"),
-            (re.compile(r'text\s*:\s*', re.IGNORECASE), "text:"),
+            # Anchored to line start: unanchored, these matched prose such as
+            # "The context of the passage:-" or "Context: ..." mid-devotional.
+            (re.compile(r'^\s*text\s*:\s*', re.IGNORECASE), "text:"),
             (re.compile(r'^\s*reading\s*:\s*', re.IGNORECASE), "reading:"),
-            (re.compile(r'verse\s*:\s*', re.IGNORECASE), "verse:"),
-            (re.compile(r'passage\s*:\s*', re.IGNORECASE), "passage:"),
+            (re.compile(r'^\s*verse\s*:\s*', re.IGNORECASE), "verse:"),
+            (re.compile(r'^\s*passage\s*:\s*', re.IGNORECASE), "passage:"),
         ]
 
         self.prayer_patterns = [
             (re.compile(r'^prayer\s*[:\-–—]+', re.IGNORECASE), "Prayer:-"),
             (re.compile(r'^prayer\s*$', re.IGNORECASE), "Prayer (standalone)"),
-            (re.compile(r'^\*?\*?prayer\*?\*?\s*[:\-–—]*', re.IGNORECASE), "**Prayer**"),
+            # A label, not prose: "Prayer, Father..." / "Prayer Father..." match,
+            # "Prayer is one of the most difficult things..." does not.
+            (re.compile(r'^\*?\*?prayer\*?\*?\s*(?:[,.;:\-–—]|$|(?=(?:father|lord|god|jesus|dear|heavenly|abba)\b))', re.IGNORECASE), "**Prayer**"),
             (re.compile(r'^let\s+us\s+pray', re.IGNORECASE), "Let us pray"),
         ]
 
@@ -135,7 +139,20 @@ class RobustThoughtProcessor:
         return any(re.search(pat, text, re.IGNORECASE) for pat in scripture_patterns)
 
     def _ref_contains_known_book(self, ref: str) -> bool:
-        return bool(re.search(self.BIBLE_BOOKS_PATTERN, ref, re.IGNORECASE))
+        """True only when the words before the chapter number are a Bible book.
+
+        A plain search let titles that merely contain a book name through, e.g.
+        'Jesus catches Peter Part 1' was taken as a reference to "Peter 1".
+        """
+        name_match = re.match(r'^\s*((?:[1-3]\s*)?[A-Za-z]+(?:\s+[A-Za-z]+)*?)\s*\d', ref)
+        if not name_match:
+            return False
+        name = re.sub(r'^(?:and|also|see)\s+', '', name_match.group(1), flags=re.IGNORECASE)
+        return bool(re.fullmatch(
+            r'(?:[1-3]\s*)?' + self.BIBLE_BOOKS_PATTERN + r'(?:\s+of\s+[A-Za-z]+)?',
+            name,
+            re.IGNORECASE,
+        ))
 
     def _extract_all_scripture_references(self, text: str) -> tuple[Optional[str], Optional[str]]:
         """Extract one or more scripture references from text, returning (combined_refs, trailing_title).

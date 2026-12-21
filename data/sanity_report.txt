@@ -1,0 +1,5 @@
+Sanity check of 365 day files in data/: 0 error(s), 3 warning(s)
+
+Day  16  WARN   devotional has only 1 paragraph(s)
+Day 191  WARN   no prayer (source may simply lack one)
+Day 281  WARN   no prayer (source may simply lack one)

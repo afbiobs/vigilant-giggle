@@ -1,15 +1,5 @@
-Sanity check of 359 day files in data/: 1 error(s), 12 warning(s)
+Sanity check of 365 day files in data/: 0 error(s), 3 warning(s)
 
 Day  16  WARN   devotional has only 1 paragraph(s)
-Day 143  WARN   scripture_ref has extra words before the reference: "The birth of Jesus Luke 2:1-7"
-Day 144  WARN   scripture_ref has extra words before the reference: "The birth of Jesus Luke 2:1-7"
-Day 145  WARN   scripture_ref has extra words before the reference: "The birth of Jesus Luke 2:1-7"
-Day 146  WARN   scripture_ref has extra words before the reference: "Mary’s Song Luke 1:46-56"
-Day 147  WARN   scripture_ref has extra words before the reference: "Mary’s Song Luke 1:46-56"
-Day 148  WARN   scripture_ref has extra words before the reference: "Mary’s Song Luke 1:46-56"
-Day 149  WARN   scripture_ref has extra words before the reference: "Mary’s Song Luke 1:46-56"
 Day 191  WARN   no prayer (source may simply lack one)
 Day 281  WARN   no prayer (source may simply lack one)
-Day 351  WARN   title is only "Part 1" - source has no title before "Part N"
-Day 352  WARN   title is only "Part 2" - source has no title before "Part N"
-Day 359  ERROR  title is 470 chars - probably scripture or devotional text: "It is very disturbing how this story has been used over the ..."
